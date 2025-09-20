@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1043152793942",
+    "project_id": "lingo-x-a3026",
+    "storage_bucket": "lingo-x-a3026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043152793942:android:855adb4c17668a614666f7",
+        "android_client_info": {
+          "package_name": "com.lingox.learn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043152793942-a9lt12monkq9q8k0srmo1j6d1p2m4sf6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lingox.learn",
+            "certificate_hash": "e5ad0f18c4a5d1f5ec3178a0aedf027323d777f8"
+          }
+        },
+        {
+          "client_id": "1043152793942-piu1cvpiv0095eulafrvmjvhriol99o7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6zpUZwtWOYeLseGfgyfKo8rwmvNj6dSk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043152793942-piu1cvpiv0095eulafrvmjvhriol99o7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,288 @@
+{
+  "language": "English",
+  "fromLanguage": "Urdu",
+  "categories": {
+    "vocabulary": [
+      {"word": "Apple", "translation": "سیب", "pronunciation": "Ae-pl"},
+      {"word": "Book", "translation": "کتاب", "pronunciation": "Buk"},
+      {"word": "House", "translation": "گھر", "pronunciation": "Haa-us"},
+      {"word": "Water", "translation": "پانی", "pronunciation": "Waa-ter"},
+      {"word": "Friend", "translation": "دوست", "pronunciation": "Frend"},
+      {"word": "School", "translation": "سکول", "pronunciation": "Skool"},
+      {"word": "Table", "translation": "میز", "pronunciation": "Tay-bl"},
+      {"word": "Chair", "translation": "کرسی", "pronunciation": "Chayr"},
+      {"word": "Pen", "translation": "قلم", "pronunciation": "Pen"},
+      {"word": "Pencil", "translation": "پینسل", "pronunciation": "Pen-sil"},
+      {"word": "Notebook", "translation": "کاپی", "pronunciation": "Note-buk"},
+      {"word": "Teacher", "translation": "استاد", "pronunciation": "Tee-cher"},
+      {"word": "Student", "translation": "طالب علم", "pronunciation": "Stoo-dent"},
+      {"word": "Sun", "translation": "سورج", "pronunciation": "Sun"},
+      {"word": "Moon", "translation": "چاند", "pronunciation": "Moon"},
+      {"word": "Star", "translation": "ستارہ", "pronunciation": "Staar"},
+      {"word": "Sky", "translation": "آسمان", "pronunciation": "Skai"},
+      {"word": "Earth", "translation": "زمین", "pronunciation": "Urth"},
+      {"word": "Tree", "translation": "درخت", "pronunciation": "Tree"},
+      {"word": "Flower", "translation": "پھول", "pronunciation": "Flau-er"},
+      {"word": "Grass", "translation": "گھاس", "pronunciation": "Graas"},
+      {"word": "River", "translation": "دریا", "pronunciation": "Ri-ver"},
+      {"word": "Mountain", "translation": "پہاڑ", "pronunciation": "Moun-tn"},
+      {"word": "Road", "translation": "سڑک", "pronunciation": "Rohd"},
+      {"word": "Car", "translation": "گاڑی", "pronunciation": "Kaar"},
+      {"word": "Bus", "translation": "بس", "pronunciation": "Bus"},
+      {"word": "Train", "translation": "ریل گاڑی", "pronunciation": "Tray-n"},
+      {"word": "Airplane", "translation": "جہاز", "pronunciation": "Air-plen"},
+      {"word": "Ship", "translation": "جہاز (کشتی)", "pronunciation": "Ship"},
+      {"word": "Market", "translation": "بازار", "pronunciation": "Maa-rkit"},
+      {"word": "Shop", "translation": "دکان", "pronunciation": "Shop"},
+      {"word": "Food", "translation": "کھانا", "pronunciation": "Food"},
+      {"word": "Rice", "translation": "چاول", "pronunciation": "Rice"},
+      {"word": "Bread", "translation": "روٹی", "pronunciation": "Bred"},
+      {"word": "Milk", "translation": "دودھ", "pronunciation": "Milk"},
+      {"word": "Egg", "translation": "انڈا", "pronunciation": "Eg"},
+      {"word": "Meat", "translation": "گوشت", "pronunciation": "Meet"},
+      {"word": "Fish", "translation": "مچھلی", "pronunciation": "Fish"},
+      {"word": "Salt", "translation": "نمک", "pronunciation": "Salt"},
+      {"word": "Sugar", "translation": "چینی", "pronunciation": "Shoo-gr"},
+      {"word": "Tea", "translation": "چائے", "pronunciation": "Tee"},
+      {"word": "Coffee", "translation": "کافی", "pronunciation": "Kof-ee"},
+      {"word": "Fruit", "translation": "پھل", "pronunciation": "Froot"},
+      {"word": "Banana", "translation": "کیلا", "pronunciation": "Ba-naa-na"},
+      {"word": "Orange", "translation": "مالٹا", "pronunciation": "O-rinj"},
+      {"word": "Mango", "translation": "آم", "pronunciation": "Man-go"},
+      {"word": "Grapes", "translation": "انگور", "pronunciation": "Grayps"},
+      {"word": "Bed", "translation": "بستر", "pronunciation": "Bed"},
+      {"word": "Room", "translation": "کمرہ", "pronunciation": "Room"},
+      {"word": "Door", "translation": "دروازہ", "pronunciation": "Dor"},
+      {"word": "Window", "translation": "کھڑکی", "pronunciation": "Win-doh"},
+      {"word": "Wall", "translation": "دیوار", "pronunciation": "Waal"},
+      {"word": "Roof", "translation": "چھت", "pronunciation": "Roof"},
+      {"word": "Floor", "translation": "فرش", "pronunciation": "Flor"},
+      {"word": "Computer", "translation": "کمپیوٹر", "pronunciation": "Kom-pyu-ter"},
+      {"word": "Mobile", "translation": "موبائل", "pronunciation": "Mo-bail"},
+      {"word": "Television", "translation": "ٹی وی", "pronunciation": "Tel-e-vizh-n"},
+      {"word": "Radio", "translation": "ریڈیو", "pronunciation": "Ray-dee-oh"},
+      {"word": "News", "translation": "خبریں", "pronunciation": "Nyoos"},
+      {"word": "Music", "translation": "موسیقی", "pronunciation": "Myoo-zik"},
+      {"word": "Song", "translation": "گانا", "pronunciation": "Song"},
+      {"word": "Game", "translation": "کھیل", "pronunciation": "Game"},
+      {"word": "Play", "translation": "کھیلنا", "pronunciation": "Play"},
+      {"word": "Work", "translation": "کام", "pronunciation": "Wurk"},
+      {"word": "Job", "translation": "نوکری", "pronunciation": "Job"},
+      {"word": "Doctor", "translation": "ڈاکٹر", "pronunciation": "Dok-tar"},
+      {"word": "Nurse", "translation": "نرس", "pronunciation": "Nurs"},
+      {"word": "Hospital", "translation": "ہسپتال", "pronunciation": "Hos-pi-tal"},
+      {"word": "Medicine", "translation": "دوائی", "pronunciation": "Med-i-sin"},
+      {"word": "Police", "translation": "پولیس", "pronunciation": "Po-lees"},
+      {"word": "Army", "translation": "فوج", "pronunciation": "Aar-mee"},
+      {"word": "Country", "translation": "ملک", "pronunciation": "Kun-tree"},
+      {"word": "City", "translation": "شہر", "pronunciation": "Sit-ee"},
+      {"word": "Village", "translation": "گاؤں", "pronunciation": "Vil-ij"},
+      {"word": "Street", "translation": "گلی", "pronunciation": "Street"},
+      {"word": "Market", "translation": "بازار", "pronunciation": "Mar-kit"},
+      {"word": "Money", "translation": "پیسہ", "pronunciation": "Mun-ee"},
+      {"word": "Bank", "translation": "بینک", "pronunciation": "Bank"},
+      {"word": "Shopkeeper", "translation": "دکاندار", "pronunciation": "Shop-kee-per"},
+      {"word": "Teacher", "translation": "استاد", "pronunciation": "Tee-cher"},
+      {"word": "Student", "translation": "طالب علم", "pronunciation": "Stu-dent"},
+      {"word": "Mother", "translation": "ماں", "pronunciation": "Muth-er"},
+      {"word": "Father", "translation": "باپ", "pronunciation": "Fa-thr"},
+      {"word": "Brother", "translation": "بھائی", "pronunciation": "Bro-thr"},
+      {"word": "Sister", "translation": "بہن", "pronunciation": "Sis-tr"},
+      {"word": "Child", "translation": "بچہ", "pronunciation": "Chaild"},
+      {"word": "Family", "translation": "خاندان", "pronunciation": "Fam-lee"},
+      {"word": "Love", "translation": "محبت", "pronunciation": "Luv"},
+      {"word": "Hate", "translation": "نفرت", "pronunciation": "Hayt"},
+      {"word": "Happy", "translation": "خوش", "pronunciation": "Hap-ee"},
+      {"word": "Sad", "translation": "اداس", "pronunciation": "Saad"},
+      {"word": "Good", "translation": "اچھا", "pronunciation": "Gud"},
+      {"word": "Bad", "translation": "برا", "pronunciation": "Baad"},
+      {"word": "Big", "translation": "بڑا", "pronunciation": "Big"},
+      {"word": "Small", "translation": "چھوٹا", "pronunciation": "Smaal"},
+      {"word": "Hot", "translation": "گرم", "pronunciation": "Hot"},
+      {"word": "Cold", "translation": "سرد", "pronunciation": "Kohld"},
+      {"word": "Day", "translation": "دن", "pronunciation": "Day"},
+      {"word": "Night", "translation": "رات", "pronunciation": "Nite"}
+    ],
+    "phrases": [
+      {"phrase": "How are you?", "translation": "آپ کیسے ہیں؟", "pronunciation": "Hao aar yoo"},
+      {"phrase": "I am fine.", "translation": "میں ٹھیک ہوں۔", "pronunciation": "I em fain"},
+      {"phrase": "What is your name?", "translation": "آپ کا نام کیا ہے؟", "pronunciation": "Waat iz yor neim"},
+      {"phrase": "My name is Ali.", "translation": "میرا نام علی ہے۔", "pronunciation": "Mai-ra naam Ali hai"},
+      {"phrase": "Where are you from?", "translation": "آپ کہاں سے ہیں؟", "pronunciation": "Wher aar yoo from"}
+    ],
+    "grammar": [
+      {
+        "topic": "Pronouns",
+        "content": {
+          "I": "میں",
+          "You": "آپ",
+          "He": "وہ (لڑکا)",
+          "She": "وہ (لڑکی)",
+          "We": "ہم",
+          "They": "وہ سب"
+        }
+      },
+      {
+        "topic": "Simple Present Tense",
+        "explanation_en": "Used to express habits, universal truths, and repeated actions.",
+        "explanation_ur": "سادہ حال عادات، عمومی سچائیوں اور بار بار ہونے والے اعمال کے لیے استعمال ہوتا ہے۔",
+        "structure_en": "Subject + Base Verb (+ s/es for he/she/it) + Object",
+        "structure_ur": "فاعل + فعل (s/es کے ساتھ برائے he/she/it) + مفعول",
+        "examples": [
+          {"english": "I eat an apple.", "urdu": "میں ایک سیب کھاتا ہوں۔"},
+          {"english": "She goes to school.", "urdu": "وہ سکول جاتی ہے۔"},
+          {"english": "We play football.", "urdu": "ہم فٹبال کھیلتے ہیں۔"}
+        ]
+      },
+      {
+        "topic": "Present Continuous Tense",
+        "explanation_en": "Used to describe actions happening right now or temporary situations.",
+        "explanation_ur": "وہ افعال جو اس وقت جاری ہیں یا وقتی حالات کو ظاہر کرنے کے لیے استعمال ہوتا ہے۔",
+        "structure_en": "Subject + is/are/am + Verb+ing + Object",
+        "structure_ur": "فاعل + ہے/ہوں/ہیں + فعل+رہا/رہی/رہے + مفعول",
+        "examples": [
+          {"english": "I am eating an apple.", "urdu": "میں ایک سیب کھا رہا ہوں۔"},
+          {"english": "She is going to school.", "urdu": "وہ سکول جا رہی ہے۔"},
+          {"english": "They are playing football.", "urdu": "وہ فٹبال کھیل رہے ہیں۔"}
+        ]
+      },
+      {
+        "topic": "Present Perfect Tense",
+        "explanation_en": "Used for actions completed in the recent past or with present relevance.",
+        "explanation_ur": "ایسے افعال جو حال ہی میں مکمل ہوئے ہوں یا حال پر اثر ڈال رہے ہوں۔",
+        "structure_en": "Subject + has/have + Past Participle + Object",
+        "structure_ur": "فاعل + ہے/ہیں + فعل کا تیسرا روپ + مفعول",
+        "examples": [
+          {"english": "I have eaten an apple.", "urdu": "میں ایک سیب کھا چکا ہوں۔"},
+          {"english": "He has written a letter.", "urdu": "وہ ایک خط لکھ چکا ہے۔"},
+          {"english": "We have completed our homework.", "urdu": "ہم اپنا ہوم ورک مکمل کر چکے ہیں۔"}
+        ]
+      },
+      {
+        "topic": "Present Perfect Continuous Tense",
+        "explanation_en": "Used to show an action that started in the past and continues till now.",
+        "explanation_ur": "ایسے کام جو ماضی میں شروع ہوئے اور اب تک جاری ہیں۔",
+        "structure_en": "Subject + has/have been + Verb+ing + Object + since/for",
+        "structure_ur": "فاعل + ہے/ہیں + رہا/رہی/رہے + سے/کے لیے + مفعول",
+        "examples": [
+          {"english": "I have been eating an apple for two hours.", "urdu": "میں دو گھنٹوں سے ایک سیب کھا رہا ہوں۔"},
+          {"english": "She has been studying since morning.", "urdu": "وہ صبح سے پڑھ رہی ہے۔"},
+          {"english": "They have been working here for years.", "urdu": "وہ یہاں سالوں سے کام کر رہے ہیں۔"}
+        ]
+      },
+      {
+        "topic": "Simple Past Tense",
+        "explanation_en": "Used to describe actions completed in the past.",
+        "explanation_ur": "وہ افعال جو ماضی میں مکمل ہو چکے ہوں۔",
+        "structure_en": "Subject + Past Verb + Object",
+        "structure_ur": "فاعل + فعل کا ماضی روپ + مفعول",
+        "examples": [
+          {"english": "I ate an apple.", "urdu": "میں نے ایک سیب کھایا۔"},
+          {"english": "She went to school.", "urdu": "وہ سکول گئی۔"},
+          {"english": "They played football.", "urdu": "انہوں نے فٹبال کھیلا۔"}
+        ]
+      },
+      {
+        "topic": "Past Continuous Tense",
+        "explanation_en": "Used to describe ongoing actions in the past.",
+        "explanation_ur": "وہ افعال جو ماضی میں جاری تھے۔",
+        "structure_en": "Subject + was/were + Verb+ing + Object",
+        "structure_ur": "فاعل + تھا/تھی/تھے + رہا/رہی/رہے + مفعول",
+        "examples": [
+          {"english": "I was eating an apple.", "urdu": "میں ایک سیب کھا رہا تھا۔"},
+          {"english": "She was going to school.", "urdu": "وہ سکول جا رہی تھی۔"},
+          {"english": "They were playing football.", "urdu": "وہ فٹبال کھیل رہے تھے۔"}
+        ]
+      },
+      {
+        "topic": "Past Perfect Tense",
+        "explanation_en": "Used for actions that were completed before another past action.",
+        "explanation_ur": "ایسے افعال جو ماضی میں کسی دوسرے فعل سے پہلے مکمل ہو گئے ہوں۔",
+        "structure_en": "Subject + had + Past Participle + Object",
+        "structure_ur": "فاعل + تھا/تھے + فعل کا تیسرا روپ + مفعول",
+        "examples": [
+          {"english": "I had eaten an apple.", "urdu": "میں ایک سیب کھا چکا تھا۔"},
+          {"english": "She had gone to school.", "urdu": "وہ سکول جا چکی تھی۔"},
+          {"english": "We had finished our homework.", "urdu": "ہم اپنا ہوم ورک مکمل کر چکے تھے۔"}
+        ]
+      },
+      {
+        "topic": "Past Perfect Continuous Tense",
+        "explanation_en": "Used to describe actions that were happening for some time in the past until another action occurred.",
+        "explanation_ur": "وہ افعال جو ماضی میں ایک مخصوص وقت تک جاری تھے۔",
+        "structure_en": "Subject + had been + Verb+ing + Object + since/for",
+        "structure_ur": "فاعل + تھا/تھے + رہا/رہی/رہے + سے/کے لیے + مفعول",
+        "examples": [
+          {"english": "I had been eating an apple for two hours.", "urdu": "میں دو گھنٹوں سے ایک سیب کھا رہا تھا۔"},
+          {"english": "She had been studying since morning.", "urdu": "وہ صبح سے پڑھ رہی تھی۔"},
+          {"english": "They had been working here for years.", "urdu": "وہ یہاں سالوں سے کام کر رہے تھے۔"}
+        ]
+      },
+      {
+        "topic": "Simple Future Tense",
+        "explanation_en": "Used to describe actions that will happen in the future.",
+        "explanation_ur": "وہ افعال جو مستقبل میں ہوں گے۔",
+        "structure_en": "Subject + will + Base Verb + Object",
+        "structure_ur": "فاعل + گا/گی/گے + فعل + مفعول",
+        "examples": [
+          {"english": "I will eat an apple.", "urdu": "میں ایک سیب کھاؤں گا۔"},
+          {"english": "She will go to school.", "urdu": "وہ سکول جائے گی۔"},
+          {"english": "We will play football.", "urdu": "ہم فٹبال کھیلیں گے۔"}
+        ]
+      },
+      {
+        "topic": "Future Continuous Tense",
+        "explanation_en": "Used to describe ongoing actions that will happen in the future.",
+        "explanation_ur": "وہ افعال جو مستقبل میں جاری ہوں گے۔",
+        "structure_en": "Subject + will be + Verb+ing + Object",
+        "structure_ur": "فاعل + رہا/رہی/رہے + ہوگا/ہوگی/ہوں گے + مفعول",
+        "examples": [
+          {"english": "I will be eating an apple.", "urdu": "میں ایک سیب کھا رہا ہوں گا۔"},
+          {"english": "She will be going to school.", "urdu": "وہ سکول جا رہی ہوگی۔"},
+          {"english": "They will be playing football.", "urdu": "وہ فٹبال کھیل رہے ہوں گے۔"}
+        ]
+      },
+      {
+        "topic": "Future Perfect Tense",
+        "explanation_en": "Used to describe actions that will be completed before a specific time in the future.",
+        "explanation_ur": "وہ افعال جو مستقبل میں ایک خاص وقت سے پہلے مکمل ہو جائیں گے۔",
+        "structure_en": "Subject + will have + Past Participle + Object",
+        "structure_ur": "فاعل + چکا/چکی/چکے ہوگا/ہوگی/ہوں گے + فعل کا تیسرا روپ + مفعول",
+        "examples": [
+          {"english": "I will have eaten an apple.", "urdu": "میں ایک سیب کھا چکا ہوں گا۔"},
+          {"english": "She will have gone to school.", "urdu": "وہ سکول جا چکی ہوگی۔"},
+          {"english": "We will have completed our homework.", "urdu": "ہم اپنا ہوم ورک مکمل کر چکے ہوں گے۔"}
+        ]
+      },
+      {
+        "topic": "Future Perfect Continuous Tense",
+        "explanation_en": "Used to describe actions that will continue up to a point in the future.",
+        "explanation_ur": "وہ افعال جو مستقبل میں ایک خاص وقت تک جاری رہیں گے۔",
+        "structure_en": "Subject + will have been + Verb+ing + Object + since/for",
+        "structure_ur": "فاعل + رہا/رہی/رہے ہوگا/ہوگی/ہوں گے + سے/کے لیے + مفعول",
+        "examples": [
+          {"english": "I will have been eating an apple for two hours.", "urdu": "میں دو گھنٹوں سے ایک سیب کھا رہا ہوں گا۔"},
+          {"english": "She will have been studying since morning.", "urdu": "وہ صبح سے پڑھ رہی ہوگی۔"},
+          {"english": "They will have been working here for years.", "urdu": "وہ یہاں سالوں سے کام کر رہے ہوں گے۔"}
+        ]
+      }
+    ],
+    "quizzes": [
+      {
+        "question": "What is the Urdu word for 'Book'?",
+        "options": ["سیب", "کتاب", "پانی", "گھر"],
+        "answer": "کتاب"
+      },
+      {
+        "question": "Translate 'How are you?'",
+        "options": ["آپ کہاں ہیں؟", "آپ کیسے ہیں؟", "تم کہاں جا رہے ہو؟", "آپ کون ہیں؟"],
+        "answer": "آپ کیسے ہیں؟"
+      },
+      {
+        "question": "Choose the correct English for 'دوست'",
+        "options": ["Apple", "House", "Friend", "Water"],
+        "answer": "Friend"
+      }
+    ]
+  }
+}

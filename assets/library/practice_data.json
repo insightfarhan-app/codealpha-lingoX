@@ -1,0 +1,1407 @@
+{
+  "practice": [
+      {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "She play piano.",
+      "She plays piano.",
+      "She playing piano."
+    ],
+    "answer": "She plays piano."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "I am go to market.",
+      "I going to market.",
+      "I am going to market."
+    ],
+    "answer": "I am going to market."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct plural:",
+    "options": [
+      "Childs",
+      "Children",
+      "Childes"
+    ],
+    "answer": "Children"
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct article:",
+    "options": [
+      "I saw a elephant.",
+      "I saw an elephant.",
+      "I saw the elephant."
+    ],
+    "answer": "I saw an elephant."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct form:",
+    "options": [
+      "He have a car.",
+      "He has a car.",
+      "He having a car."
+    ],
+    "answer": "He has a car."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "We was happy.",
+      "We were happy.",
+      "We is happy."
+    ],
+    "answer": "We were happy."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "There is many people.",
+      "There are many people.",
+      "There were much people."
+    ],
+    "answer": "There are many people."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Becaus",
+      "Because",
+      "Becauss"
+    ],
+    "answer": "Because"
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct tense:",
+    "options": [
+      "I eat breakfast yesterday.",
+      "I ate breakfast yesterday.",
+      "I eating breakfast yesterday."
+    ],
+    "answer": "I ate breakfast yesterday."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct question:",
+    "options": [
+      "Where you live?",
+      "Where do you live?",
+      "Where are you lives?"
+    ],
+    "answer": "Where do you live?"
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "They has finished their work.",
+      "They have finished their work.",
+      "They having finished their work."
+    ],
+    "answer": "They have finished their work."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct tense:",
+    "options": [
+      "She will goes tomorrow.",
+      "She will go tomorrow.",
+      "She going tomorrow."
+    ],
+    "answer": "She will go tomorrow."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct conditional:",
+    "options": [
+      "If it rain, we will cancel the trip.",
+      "If it rains, we will cancel the trip.",
+      "If it raining, we will cancel the trip."
+    ],
+    "answer": "If it rains, we will cancel the trip."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct passive voice:",
+    "options": [
+      "The cake was eaten by him.",
+      "The cake eaten by him.",
+      "The cake is eat by him."
+    ],
+    "answer": "The cake was eaten by him."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "She said me the truth.",
+      "She told me the truth.",
+      "She tell me the truth."
+    ],
+    "answer": "She told me the truth."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct indirect speech:",
+    "options": [
+      "He said he is tired.",
+      "He said he was tired.",
+      "He said he be tired."
+    ],
+    "answer": "He said he was tired."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Neither of them are ready.",
+      "Neither of them is ready.",
+      "Neither of them were ready."
+    ],
+    "answer": "Neither of them is ready."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct form:",
+    "options": [
+      "She prefers tea than coffee.",
+      "She prefers tea to coffee.",
+      "She prefers tea over than coffee."
+    ],
+    "answer": "She prefers tea to coffee."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct relative clause:",
+    "options": [
+      "The man which is standing there is my uncle.",
+      "The man who is standing there is my uncle.",
+      "The man whom is standing there is my uncle."
+    ],
+    "answer": "The man who is standing there is my uncle."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct modal verb:",
+    "options": [
+      "She can sings well.",
+      "She can sing well.",
+      "She cans sing well."
+    ],
+    "answer": "She can sing well."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct subjunctive form:",
+    "options": [
+      "If I was you, I would apologize.",
+      "If I were you, I would apologize.",
+      "If I am you, I would apologize."
+    ],
+    "answer": "If I were you, I would apologize."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "No sooner the bell rang than the students rushed out.",
+      "No sooner had the bell rung than the students rushed out.",
+      "No sooner has the bell rung than the students rushed out."
+    ],
+    "answer": "No sooner had the bell rung than the students rushed out."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct parallel structure:",
+    "options": [
+      "She likes dancing, to sing, and reading.",
+      "She likes dancing, singing, and reading.",
+      "She likes to dancing, singing, and reading."
+    ],
+    "answer": "She likes dancing, singing, and reading."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Hardly I had reached when it started raining.",
+      "Hardly had I reached when it started raining.",
+      "Hardly I reached when it started raining."
+    ],
+    "answer": "Hardly had I reached when it started raining."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct reported speech:",
+    "options": [
+      "He said that he will come tomorrow.",
+      "He said that he would come tomorrow.",
+      "He said that he comes tomorrow."
+    ],
+    "answer": "He said that he would come tomorrow."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Neither the teacher nor the students was present.",
+      "Neither the teacher nor the students were present.",
+      "Neither the teacher nor the students is present."
+    ],
+    "answer": "Neither the teacher nor the students were present."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct inversion:",
+    "options": [
+      "Rarely he had seen such a view.",
+      "Rarely had he seen such a view.",
+      "Rarely he seen such a view."
+    ],
+    "answer": "Rarely had he seen such a view."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct conditional:",
+    "options": [
+      "If he studied harder, he will pass.",
+      "If he studied harder, he would pass.",
+      "If he studies harder, he would pass."
+    ],
+    "answer": "If he studied harder, he would pass."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct usage:",
+    "options": [
+      "Despite of the rain, the match continued.",
+      "In spite of the rain, the match continued.",
+      "Although of the rain, the match continued."
+    ],
+    "answer": "In spite of the rain, the match continued."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct tense sequence:",
+    "options": [
+      "He said he has finished his homework.",
+      "He said he had finished his homework.",
+      "He said he finishes his homework."
+    ],
+    "answer": "He said he had finished his homework."
+  },
+    {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "They is my friends.",
+      "They are my friends.",
+      "They am my friends."
+    ],
+    "answer": "They are my friends."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct word:",
+    "options": [
+      "Tomatoes is red.",
+      "Tomatoes are red.",
+      "Tomatoes be red."
+    ],
+    "answer": "Tomatoes are red."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct spelling:",
+    "options": [
+      "Enviroment",
+      "Environment",
+      "Environmant"
+    ],
+    "answer": "Environment"
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct past tense:",
+    "options": [
+      "She write a letter yesterday.",
+      "She wrote a letter yesterday.",
+      "She writed a letter yesterday."
+    ],
+    "answer": "She wrote a letter yesterday."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "We is ready.",
+      "We are ready.",
+      "We be ready."
+    ],
+    "answer": "We are ready."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct question:",
+    "options": [
+      "Do he like pizza?",
+      "Does he like pizza?",
+      "Did he likes pizza?"
+    ],
+    "answer": "Does he like pizza?"
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct pronoun:",
+    "options": [
+      "Me am happy.",
+      "I am happy.",
+      "Mine am happy."
+    ],
+    "answer": "I am happy."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct negative form:",
+    "options": [
+      "He don’t plays football.",
+      "He doesn’t play football.",
+      "He not plays football."
+    ],
+    "answer": "He doesn’t play football."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct verb:",
+    "options": [
+      "She eat breakfast now.",
+      "She eats breakfast now.",
+      "She eating breakfast now."
+    ],
+    "answer": "She eats breakfast now."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct plural:",
+    "options": [
+      "Mouses",
+      "Mice",
+      "Mices"
+    ],
+    "answer": "Mice"
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct past perfect form:",
+    "options": [
+      "She had finished the work before he arrived.",
+      "She has finished the work before he arrived.",
+      "She finished the work before he had arrived."
+    ],
+    "answer": "She had finished the work before he arrived."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct comparative:",
+    "options": [
+      "This book is more better than that one.",
+      "This book is better than that one.",
+      "This book is gooder than that one."
+    ],
+    "answer": "This book is better than that one."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct modal verb:",
+    "options": [
+      "You musts wear a helmet.",
+      "You must wear a helmet.",
+      "You musted wear a helmet."
+    ],
+    "answer": "You must wear a helmet."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct passive voice:",
+    "options": [
+      "The letter is wrote by her.",
+      "The letter was written by her.",
+      "The letter was writing by her."
+    ],
+    "answer": "The letter was written by her."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct indirect speech:",
+    "options": [
+      "She said that she likes ice cream.",
+      "She said that she like ice cream.",
+      "She said that she liking ice cream."
+    ],
+    "answer": "She said that she likes ice cream."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct conditional:",
+    "options": [
+      "If you heat ice, it melts.",
+      "If you heated ice, it melts.",
+      "If you heats ice, it melted."
+    ],
+    "answer": "If you heat ice, it melts."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct usage:",
+    "options": [
+      "I look forward to meet you.",
+      "I look forward to meeting you.",
+      "I look forward to met you."
+    ],
+    "answer": "I look forward to meeting you."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Neither John nor Mary are late.",
+      "Neither John nor Mary is late.",
+      "Neither John nor Mary was late."
+    ],
+    "answer": "Neither John nor Mary is late."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct tense:",
+    "options": [
+      "By next year, I will have completed the course.",
+      "By next year, I will completed the course.",
+      "By next year, I have completed the course."
+    ],
+    "answer": "By next year, I will have completed the course."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct relative pronoun:",
+    "options": [
+      "The book, that is on the table, is mine.",
+      "The book, which is on the table, is mine.",
+      "The book, whom is on the table, is mine."
+    ],
+    "answer": "The book, which is on the table, is mine."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct subjunctive sentence:",
+    "options": [
+      "It is important that he be here on time.",
+      "It is important that he is here on time.",
+      "It is important that he was here on time."
+    ],
+    "answer": "It is important that he be here on time."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct inversion:",
+    "options": [
+      "Seldom I have seen such beauty.",
+      "Seldom have I seen such beauty.",
+      "Seldom had I see such beauty."
+    ],
+    "answer": "Seldom have I seen such beauty."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct conditional:",
+    "options": [
+      "If she had known, she would tell us.",
+      "If she had known, she would have told us.",
+      "If she has known, she would told us."
+    ],
+    "answer": "If she had known, she would have told us."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct sentence:",
+    "options": [
+      "Not only he is clever but also hardworking.",
+      "Not only is he clever but also hardworking.",
+      "Not only clever he is but also hardworking."
+    ],
+    "answer": "Not only is he clever but also hardworking."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct usage:",
+    "options": [
+      "She insisted that he goes to the doctor.",
+      "She insisted that he go to the doctor.",
+      "She insisted that he went to the doctor."
+    ],
+    "answer": "She insisted that he go to the doctor."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct parallelism:",
+    "options": [
+      "He likes running, swimming, and to bike.",
+      "He likes running, swimming, and biking.",
+      "He likes to running, swimming, and biking."
+    ],
+    "answer": "He likes running, swimming, and biking."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct tense sequence:",
+    "options": [
+      "She said she has finished her homework.",
+      "She said she had finished her homework.",
+      "She said she finishes her homework."
+    ],
+    "answer": "She said she had finished her homework."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct advanced usage:",
+    "options": [
+      "No sooner he had left than the phone rang.",
+      "No sooner had he left than the phone rang.",
+      "No sooner he left than the phone rang."
+    ],
+    "answer": "No sooner had he left than the phone rang."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct grammar:",
+    "options": [
+      "The number of students are increasing.",
+      "The number of students is increasing.",
+      "The number of students were increasing."
+    ],
+    "answer": "The number of students is increasing."
+  },
+  {
+    "type": "mcq",
+    "question": "Choose the correct formal usage:",
+    "options": [
+      "Were I rich, I would travel the world.",
+      "Was I rich, I would travel the world.",
+      "If I was rich, I would travel the world."
+    ],
+    "answer": "Were I rich, I would travel the world."
+  },
+
+
+
+    {
+      "type": "fill_blank",
+      "question": "She ___ playing the piano.",
+      "answer": "is"
+    },
+    {
+    "type": "fill_blank",
+    "question": "He ___ to school every day.",
+    "answer": "goes"
+  },
+  {
+    "type": "fill_blank",
+    "question": "They ___ football on Sundays.",
+    "answer": "play"
+  },
+  {
+    "type": "fill_blank",
+    "question": "I ___ a new book yesterday.",
+    "answer": "bought"
+  },
+  {
+    "type": "fill_blank",
+    "question": "We ___ to the park tomorrow.",
+    "answer": "will go"
+  },
+  {
+    "type": "fill_blank",
+    "question": "She ___ very happy now.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "The sun ___ in the east.",
+    "answer": "rises"
+  },
+  {
+    "type": "fill_blank",
+    "question": "My father ___ a doctor.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "They ___ late for the meeting.",
+    "answer": "were"
+  },
+  {
+    "type": "fill_blank",
+    "question": "I ___ breakfast every morning.",
+    "answer": "eat"
+  },
+  {
+    "type": "fill_blank",
+    "question": "She ___ in London last year.",
+    "answer": "lived"
+  },
+  {
+    "type": "fill_blank",
+    "question": "We ___ friends since childhood.",
+    "answer": "have been"
+  },
+  {
+    "type": "fill_blank",
+    "question": "I ___ already finished my homework.",
+    "answer": "have"
+  },
+  {
+    "type": "fill_blank",
+    "question": "She ___ to the party last night.",
+    "answer": "went"
+  },
+  {
+    "type": "fill_blank",
+    "question": "They ___ English fluently.",
+    "answer": "speak"
+  },
+  {
+    "type": "fill_blank",
+    "question": "The baby ___ crying loudly.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "We ___ in the garden now.",
+    "answer": "are"
+  },
+  {
+    "type": "fill_blank",
+    "question": "She ___ a song beautifully.",
+    "answer": "sings"
+  },
+  {
+    "type": "fill_blank",
+    "question": "I ___ my keys yesterday.",
+    "answer": "lost"
+  },
+  {
+    "type": "fill_blank",
+    "question": "They ___ finished their work already.",
+    "answer": "have"
+  },
+  {
+    "type": "fill_blank",
+    "question": "The children ___ playing outside.",
+    "answer": "are"
+  },
+  {
+    "type": "fill_blank",
+    "question": "He ___ very tall and strong.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "We ___ waiting for the bus.",
+    "answer": "are"
+  },
+  {
+    "type": "fill_blank",
+    "question": "She ___ cooking dinner right now.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "They ___ to the zoo yesterday.",
+    "answer": "went"
+  },
+  {
+    "type": "fill_blank",
+    "question": "The cat ___ sleeping on the sofa.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "I ___ to the market in the morning.",
+    "answer": "went"
+  },
+  {
+    "type": "fill_blank",
+    "question": "She ___ been my best friend for years.",
+    "answer": "has"
+  },
+  {
+    "type": "fill_blank",
+    "question": "They ___ not at home yesterday.",
+    "answer": "were"
+  },
+  {
+    "type": "fill_blank",
+    "question": "He ___ swimming every weekend.",
+    "answer": "goes"
+  },
+  {
+    "type": "fill_blank",
+    "question": "I ___ very tired last night.",
+    "answer": "was"
+  },
+  {
+    "type": "fill_blank",
+    "question": "The teacher ___ us English.",
+    "answer": "teaches"
+  },
+  {
+    "type": "fill_blank",
+    "question": "We ___ a movie yesterday evening.",
+    "answer": "watched"
+  },
+  {
+    "type": "fill_blank",
+    "question": "She ___ always kind to others.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "They ___ at school now.",
+    "answer": "are"
+  },
+  {
+    "type": "fill_blank",
+    "question": "I ___ a letter to my friend last week.",
+    "answer": "wrote"
+  },
+  {
+    "type": "fill_blank",
+    "question": "She ___ studying for her exams.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "We ___ to Paris next summer.",
+    "answer": "will go"
+  },
+  {
+    "type": "fill_blank",
+    "question": "He ___ reading a book now.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "They ___ dinner at 8 p.m.",
+    "answer": "have"
+  },
+  {
+    "type": "fill_blank",
+    "question": "I ___ coffee every morning.",
+    "answer": "drink"
+  },
+  {
+    "type": "fill_blank",
+    "question": "She ___ not like spicy food.",
+    "answer": "does"
+  },
+  {
+    "type": "fill_blank",
+    "question": "We ___ playing chess yesterday.",
+    "answer": "were"
+  },
+  {
+    "type": "fill_blank",
+    "question": "He ___ a car last month.",
+    "answer": "bought"
+  },
+  {
+    "type": "fill_blank",
+    "question": "They ___ always punctual.",
+    "answer": "are"
+  },
+  {
+    "type": "fill_blank",
+    "question": "I ___ been to London once.",
+    "answer": "have"
+  },
+  {
+    "type": "fill_blank",
+    "question": "She ___ a new dress for the party.",
+    "answer": "bought"
+  },
+  {
+    "type": "fill_blank",
+    "question": "We ___ a picnic next weekend.",
+    "answer": "will have"
+  },
+  {
+    "type": "fill_blank",
+    "question": "The dog ___ barking loudly.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "He ___ never late for work.",
+    "answer": "is"
+  },
+  {
+    "type": "fill_blank",
+    "question": "They ___ studying English for two years.",
+    "answer": "have been"
+  },
+    {
+      "type": "rearrange",
+      "question": "Rearrange to form a correct sentence:",
+      "words": ["to", "go", "want", "I", "market", "the"],
+      "answer": "I want to go to the market."
+    },
+    {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["book", "reading", "is", "she", "a"],
+    "answer": "She is reading a book."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["the", "cat", "sleeping", "is", "under", "table", "the"],
+    "answer": "The cat is sleeping under the table."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["friends", "playing", "are", "my", "football"],
+    "answer": "My friends are playing football."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["the", "bus", "waiting", "is", "he", "for"],
+    "answer": "He is waiting for the bus."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["going", "to", "I", "am", "school"],
+    "answer": "I am going to school."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["the", "flowers", "beautiful", "are"],
+    "answer": "The flowers are beautiful."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["at", "they", "night", "study"],
+    "answer": "They study at night."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["cake", "baked", "mother", "delicious", "a", "my"],
+    "answer": "My mother baked a delicious cake."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["raining", "it", "is", "outside"],
+    "answer": "It is raining outside."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["the", "on", "is", "table", "book", "the"],
+    "answer": "The book is on the table."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["her", "dog", "playing", "with", "is", "she"],
+    "answer": "She is playing with her dog."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["fast", "very", "runs", "boy", "the"],
+    "answer": "The boy runs very fast."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["morning", "the", "in", "birds", "sing"],
+    "answer": "Birds sing in the morning."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["a", "story", "telling", "is", "teacher", "the"],
+    "answer": "The teacher is telling a story."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["lives", "near", "river", "the", "he"],
+    "answer": "He lives near the river."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["coffee", "morning", "drinks", "every", "she"],
+    "answer": "She drinks coffee every morning."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["happy", "are", "we", "today"],
+    "answer": "We are happy today."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["teacher", "kind", "the", "very", "is"],
+    "answer": "The teacher is very kind."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["rain", "after", "rainbow", "a", "appeared"],
+    "answer": "A rainbow appeared after rain."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["reading", "is", "interesting", "very", "book", "this"],
+    "answer": "This book is very interesting."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["car", "red", "a", "has", "he"],
+    "answer": "He has a red car."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["pen", "lost", "my", "I"],
+    "answer": "I lost my pen."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["apples", "some", "buy", "to", "want", "I"],
+    "answer": "I want to buy some apples."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["watching", "they", "are", "movie", "a"],
+    "answer": "They are watching a movie."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["train", "the", "missed", "I"],
+    "answer": "I missed the train."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["class", "quiet", "the", "be", "please"],
+    "answer": "Please be quiet in the class."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["doctor", "a", "become", "to", "wants", "she"],
+    "answer": "She wants to become a doctor."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["dog", "brown", "big", "a", "saw", "I"],
+    "answer": "I saw a big brown dog."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["river", "the", "in", "swimming", "are", "boys", "the"],
+    "answer": "The boys are swimming in the river."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["notebook", "her", "forgot", "she"],
+    "answer": "She forgot her notebook."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["ride", "a", "like", "would", "I", "horse"],
+    "answer": "I would like a horse ride."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["homework", "his", "doing", "is", "he"],
+    "answer": "He is doing his homework."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["sing", "beautifully", "can", "she"],
+    "answer": "She can sing beautifully."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["come", "yesterday", "did", "he"],
+    "answer": "He did come yesterday."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["the", "to", "library", "went", "students"],
+    "answer": "The students went to the library."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["flowers", "beautiful", "picked", "garden", "the", "from", "she"],
+    "answer": "She picked beautiful flowers from the garden."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["arrived", "train", "the", "late"],
+    "answer": "The train arrived late."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["singing", "is", "he", "song", "a"],
+    "answer": "He is singing a song."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["eat", "want", "I", "something"],
+    "answer": "I want to eat something."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["story", "the", "heard", "I", "already"],
+    "answer": "I already heard the story."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["water", "need", "we", "some"],
+    "answer": "We need some water."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["like", "much", "very", "chocolates", "I"],
+    "answer": "I like chocolates very much."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["father", "reading", "is", "newspaper", "the"],
+    "answer": "Father is reading the newspaper."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["school", "after", "play", "they"],
+    "answer": "They play after school."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["English", "learning", "are", "we"],
+    "answer": "We are learning English."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["cake", "a", "bake", "will", "she"],
+    "answer": "She will bake a cake."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["brother", "older", "my", "helpful", "is"],
+    "answer": "My older brother is helpful."
+  },
+  {
+    "type": "rearrange",
+    "question": "Rearrange to form a correct sentence:",
+    "words": ["go", "to", "want", "the", "I", "park"],
+    "answer": "I want to go to the park."
+  },
+    {
+      "type": "translation",
+      "question": "Translate into English: 'میں کھانا کھا رہا ہوں'",
+      "answer": "I am eating food."
+    },
+    
+  {
+    "type": "translation",
+    "question": "Translate into English: 'میں سکول جا رہا ہوں'",
+    "answer": "I am going to school."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'وہ کتاب پڑھ رہی ہے'",
+    "answer": "She is reading a book."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'میں پانی پی رہا ہوں'",
+    "answer": "I am drinking water."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'ہم کھیل رہے ہیں'",
+    "answer": "We are playing."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'وہ سو رہا ہے'",
+    "answer": "He is sleeping."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'میں اردو سیکھ رہا ہوں'",
+    "answer": "I am learning Urdu."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'وہ کھانا پکا رہی ہے'",
+    "answer": "She is cooking food."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'میں خط لکھ رہا ہوں'",
+    "answer": "I am writing a letter."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'بچے کھیل کے میدان میں ہیں'",
+    "answer": "The children are in the playground."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'میرا دوست پڑھ رہا ہے'",
+    "answer": "My friend is studying."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'میں ٹی وی دیکھ رہا ہوں'",
+    "answer": "I am watching TV."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'وہ بازار جا رہی ہے'",
+    "answer": "She is going to the market."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'میں کرکٹ کھیل رہا ہوں'",
+    "answer": "I am playing cricket."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'وہ گاڑی چلا رہا ہے'",
+    "answer": "He is driving a car."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'میں کھانا بنا رہا ہوں'",
+    "answer": "I am making food."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'ہم پڑھائی کر رہے ہیں'",
+    "answer": "We are studying."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'وہ گانا گا رہی ہے'",
+    "answer": "She is singing a song."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'میں سو رہا ہوں'",
+    "answer": "I am sleeping."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'وہ اخبار پڑھ رہا ہے'",
+    "answer": "He is reading the newspaper."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into English: 'میں کمپیوٹر استعمال کر رہا ہوں'",
+    "answer": "I am using the computer."
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'She is writing a story.'",
+    "answer": "وہ کہانی لکھ رہی ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'I am learning English.'",
+    "answer": "میں انگریزی سیکھ رہا ہوں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'They are playing football.'",
+    "answer": "وہ فٹبال کھیل رہے ہیں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'He is reading a newspaper.'",
+    "answer": "وہ اخبار پڑھ رہا ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'We are drinking tea.'",
+    "answer": "ہم چائے پی رہے ہیں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'The teacher is teaching.'",
+    "answer": "استاد پڑھا رہا ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'I am eating rice.'",
+    "answer": "میں چاول کھا رہا ہوں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'She is going to school.'",
+    "answer": "وہ سکول جا رہی ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'Children are playing in the park.'",
+    "answer": "بچے پارک میں کھیل رہے ہیں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'I am reading a book.'",
+    "answer": "میں کتاب پڑھ رہا ہوں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'We are watching television.'",
+    "answer": "ہم ٹیلیویژن دیکھ رہے ہیں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'He is eating bread.'",
+    "answer": "وہ روٹی کھا رہا ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'She is drinking water.'",
+    "answer": "وہ پانی پی رہی ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'I am writing homework.'",
+    "answer": "میں ہوم ورک لکھ رہا ہوں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'We are going to the market.'",
+    "answer": "ہم بازار جا رہے ہیں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'The boy is running fast.'",
+    "answer": "لڑکا تیزی سے دوڑ رہا ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'She is cooking rice.'",
+    "answer": "وہ چاول پکا رہی ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'I am listening to music.'",
+    "answer": "میں موسیقی سن رہا ہوں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'They are talking.'",
+    "answer": "وہ بات کر رہے ہیں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'He is driving a car.'",
+    "answer": "وہ گاڑی چلا رہا ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'We are studying together.'",
+    "answer": "ہم اکٹھے پڑھ رہے ہیں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'She is dancing beautifully.'",
+    "answer": "وہ خوبصورتی سے ناچ رہی ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'I am painting a picture.'",
+    "answer": "میں تصویر بنا رہا ہوں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'Children are sleeping.'",
+    "answer": "بچے سو رہے ہیں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'The teacher is writing on the board.'",
+    "answer": "استاد بورڈ پر لکھ رہا ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'He is opening the door.'",
+    "answer": "وہ دروازہ کھول رہا ہے۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'We are cleaning the room.'",
+    "answer": "ہم کمرہ صاف کر رہے ہیں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'I am waiting for my friend.'",
+    "answer": "میں اپنے دوست کا انتظار کر رہا ہوں۔"
+  },
+  {
+    "type": "translation",
+    "question": "Translate into Urdu: 'She is washing clothes.'",
+    "answer": "وہ کپڑے دھو رہی ہے۔"
+  }
+  ]
+}
